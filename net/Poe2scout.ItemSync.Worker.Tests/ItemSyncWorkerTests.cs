@@ -206,6 +206,6 @@ public class ItemSyncWorkerTests
     await fixture.Worker.RunIteration(CancellationToken.None);
 
     Assert.Equal(["poe2", "alternate"], identifiers);
-    Assert.Equal([TimeSpan.FromDays(1)], delays);
+    Assert.Equal([TimeSpan.FromHours(3)], delays);
   }
 }

@@ -41,7 +41,7 @@ public sealed class ItemSyncWorker(
       await SyncCurrencies(currencies.Result!, game.GameId, cancellationToken);
     }
 
-    await Delay(TimeSpan.FromDays(1), cancellationToken);
+    await Delay(TimeSpan.FromHours(3), cancellationToken);
   }
 
   private async Task SyncItems(
